@@ -1,0 +1,98 @@
+"ola","cantidad","estimacion","error_estandar","lim_inf","lim_sup","n"
+"1","IM C1",0.196109285798882,0.170253817088587,-0.139078786936785,0.531297358534548,NA
+"1","IM C2",0.371001590961521,0.117804289787687,0.139086875521138,0.602916306401905,NA
+"1","IM C3",0.254666764474162,0.159455229787149,-0.059261864636842,0.568595393585167,NA
+"1","IM C4 por UPM (municipio en los estratos 1 a 3)",0.430260393781154,0.116506174525388,0.200888975410506,0.659631812151802,NA
+"1","IM C4 solo sectores censales",0.405552960337487,0.15413595848552,0.102063976360857,0.709041944314116,NA
+"1","IM C5",-0.0709496637419774,0.229441158221159,-0.522631313054178,0.380731985570223,NA
+"1","IM C6 sin el indicador de dificultad",-0.235268200351886,0.354437278788355,-0.93333144469596,0.462795043992189,NA
+"1","IM C6 con el indicador de dificultad",-0.221656376390849,0.348437924993601,-0.908009149636317,0.46469639685462,NA
+"1","IM S1",0.519029613628265,0.123382843984983,0.276126165955916,0.761933061300613,NA
+"1","IM S2",0.302497418861419,0.0943746538445233,0.116693903940946,0.488300933781892,NA
+"1","IM S15",0.450330650838795,0.119001210861594,0.216050831613354,0.684610470064236,NA
+"1","IM H1 con e11 = 0 como «sin hijos»",0.475445926068525,0.0715905858908614,0.334517425477925,0.616374426659124,8307
+"1","IM H2 con e11 = 0 como «sin hijos»",0.450300351471755,0.119264823886845,0.215523493670952,0.685077209272559,8307
+"1","IM H3 con e11 = 0 como «sin hijos»",0.246855873086361,0.10502441686049,0.0401117403296501,0.453600005843071,8307
+"1","CC tres categorias: tiene amigos y los ve menos",0.333934186297767,0.106340127027211,0.124600033377086,0.543268339218448,7821
+"1","CC tres categorias: no tiene amigos",0.56204863519875,0.0951857855993184,0.374672182343619,0.749425088053881,7821
+"1","CC tres categorias: ve menos a familiares",0.149367453960704,0.0563023987671603,0.0385342691337759,0.260200638787632,7821
+"1","CC tres categorias: no tiene familiares fuera",0.0640414290573098,0.145387069324232,-0.222157956380895,0.350240814495515,7821
+"1","CC tres categorias: H3 con la misma codificacion en ambos lados",0.0801921761128087,0.140264047353361,-0.195922366522905,0.356306718748522,7821
+"1","CC tres categorias: H2 entre quienes tienen el vinculo",0.184566732337063,0.118035807925009,-0.04779076578749,0.416924230461616,7821
+"1","% ponderado sin amigos entre quienes no los ven",55.0881413498376,NA,NA,NA,1474
+"1","% de la muestra de sintomas en estratos donde la UPM es un municipio",65.1017214397496,NA,NA,NA,8307
+"2","IM C1",0.419689080578821,0.208503919216832,0.00897421308471485,0.830403948072927,NA
+"2","IM C2",0.442738198908351,0.119532923302086,0.207281051177012,0.67819534663969,NA
+"2","IM C3",0.231238594874409,0.160797585708901,-0.0853636265944686,0.547840816343288,NA
+"2","IM C4 por UPM (municipio en los estratos 1 a 3)",0.476370912601021,0.130857908912214,0.218699562337704,0.734042262864337,NA
+"2","IM C4 solo sectores censales",0.378331578217293,0.147479485052076,0.0878899135413433,0.668773242893242,NA
+"2","IM C5",-0.0543694245211519,0.234580406877333,-0.51621290491367,0.407474055871366,NA
+"2","IM C6 sin el indicador de dificultad",-0.75917726232091,0.509976452232002,-1.76322066626048,0.24486614161866,NA
+"2","IM C6 con el indicador de dificultad",-0.629697762214627,0.521405460136329,-1.65623398185418,0.396838457424925,NA
+"2","IM S1",0.621910773418385,0.138315816836891,0.349556843953299,0.894264702883472,NA
+"2","IM S2",0.497725981711667,0.116618115844614,0.268123599532946,0.727328363890389,NA
+"2","IM S15",0.474474767264467,0.128372293676746,0.221682967832456,0.727266566696478,NA
+"2","IM H1 con e11 = 0 como «sin hijos»",0.668336410371719,0.1045375256369,0.462537603988592,0.874135216754845,8676
+"2","IM H2 con e11 = 0 como «sin hijos»",0.475037496375264,0.12865506812088,0.221759457765644,0.728315534984885,8676
+"2","IM H3 con e11 = 0 como «sin hijos»",0.620049966350156,0.14909909503957,0.32652459730204,0.913575335398271,8676
+"2","CC tres categorias: tiene amigos y los ve menos",0.437185860817809,0.129042824628957,0.183144461625055,0.691227260010563,7783
+"2","CC tres categorias: no tiene amigos",0.854681002874924,0.151992848795127,0.555458817633466,1.15390318811638,7783
+"2","CC tres categorias: ve menos a familiares",0.206270399148561,0.0774854314670638,0.0537279584235771,0.358812839873545,7783
+"2","CC tres categorias: no tiene familiares fuera",0.201126234487791,0.105854953523214,-0.00726613898856235,0.409518607964145,7783
+"2","CC tres categorias: H3 con la misma codificacion en ambos lados",0.414920893219327,0.164148218212505,0.0917689229365494,0.738072863502105,7783
+"2","CC tres categorias: H2 entre quienes tienen el vinculo",0.230915461669248,0.169305794378267,-0.102390020591905,0.564220943930401,7783
+"2","% ponderado sin amigos entre quienes no los ven",55.9589453812742,NA,NA,NA,1223
+"2","% de la muestra de sintomas en estratos donde la UPM es un municipio",66.5629322268326,NA,NA,NA,8676
+"1+2","IM C1, sintesis, correlacion 0.3",0.285548188190375,0.15000947159829,-0.00846497348215808,0.579561349862908,NA
+"1+2","IM C2, sintesis, correlacion 0.3",0.40634743271725,0.0956649053694854,0.218847663608626,0.593847201825873,NA
+"1+2","IM C3, sintesis, correlacion 0.3",0.243050878310353,0.129094111594165,-0.00996893103040553,0.496070687651111,NA
+"1+2","IM C4 por UPM (municipio en los estratos 1 a 3), sintesis, correlacion 0.3",0.450649357547089,0.0991363061432736,0.256345767945936,0.644952947148242,NA
+"1+2","IM C4 solo sectores censales, sintesis, correlacion 0.3",0.391341802028452,0.12148261889606,0.15324024424457,0.629443359812334,NA
+"1+2","IM C5, sintesis, correlacion 0.3",-0.062843155255463,0.187013364466536,-0.429382614237536,0.30369630372661,NA
+"1+2","IM C6 sin el indicador de dificultad, sintesis, correlacion 0.3",-0.405909075492538,0.329434664400295,-1.05158915297615,0.239771001991079,NA
+"1+2","IM C6 con el indicador de dificultad, sintesis, correlacion 0.3",-0.347624690282397,0.327400858269745,-0.989318580998599,0.294069200433805,NA
+"1+2","IM S1, sintesis, correlacion 0.3",0.564618671494842,0.104901184978108,0.359016127002176,0.770221215987508,NA
+"1+2","IM S2, sintesis, correlacion 0.3",0.379756374799555,0.0834326449752578,0.216231395513133,0.543281354085976,NA
+"1+2","IM S15, sintesis, correlacion 0.3",0.461489384537661,0.0994720592545407,0.266527730930727,0.656451038144594,NA
+"1+2","IM H1 con e11 = 0 como «sin hijos», sintesis, correlacion 0.3",0.537028543810199,0.0668193771815341,0.406064971064995,0.667992116555404,NA
+"1+2","IM H2 con e11 = 0 como «sin hijos», sintesis, correlacion 0.3",0.461733319008869,0.0996918497134945,0.26634088401824,0.657125753999498,NA
+"1+2","IM H3 con e11 = 0 como «sin hijos», sintesis, correlacion 0.3",0.370617026475119,0.0972355031694079,0.18003894224445,0.561195110705789,NA
+"1+2","CC tres categorias: tiene amigos y los ve menos, sintesis, correlacion 0.3",0.375693181727799,0.0933697733484316,0.192691788720205,0.558694574735393,NA
+"1+2","CC tres categorias: no tiene amigos, sintesis, correlacion 0.3",0.644485478282423,0.0909090759718696,0.466306963509743,0.822663993055103,NA
+"1+2","CC tres categorias: ve menos a familiares, sintesis, correlacion 0.3",0.169029652143954,0.0516387126277087,0.0678196351856317,0.270239669102277,NA
+"1+2","CC tres categorias: no tiene familiares fuera, sintesis, correlacion 0.3",0.153632556092369,0.0970254704394977,-0.0365338715521026,0.34379898373684,NA
+"1+2","CC tres categorias: H3 con la misma codificacion en ambos lados, sintesis, correlacion 0.3",0.221454420229063,0.121411649303301,-0.0165080397090142,0.459416880167141,NA
+"1+2","CC tres categorias: H2 entre quienes tienen el vinculo, sintesis, correlacion 0.3",0.199726318701556,0.109610897980031,-0.0151070936523983,0.414559731055511,NA
+"3","C2 probabilidad (%) de apoyar en la ola 3 sola si la diferencia es 0.30",76.0189279777383,NA,NA,NA,NA
+"3","C2 probabilidad (%) de apoyar en la ola 3 sola si es la sintesis propia",95.076289972448,NA,NA,NA,NA
+"3","C2 valor en la ola 3 desde el que la sintesis de tres olas apoya",-0.264035562108937,NA,NA,NA,NA
+"3","C3 probabilidad (%) de apoyar en la ola 3 sola si la diferencia es 0.30",50.6591960431281,NA,NA,NA,NA
+"3","C3 probabilidad (%) de apoyar en la ola 3 sola si es la sintesis propia",35.9919776557472,NA,NA,NA,NA
+"3","C3 valor en la ola 3 desde el que la sintesis de tres olas apoya",0.192437545906738,NA,NA,NA,NA
+"3","C5 probabilidad (%) de apoyar en la ola 3 sola si la diferencia es 0.30",27.5592522396409,NA,NA,NA,NA
+"3","C5 probabilidad (%) de apoyar en la ola 3 sola si es la sintesis propia",1.23620510167821,NA,NA,NA,NA
+"3","C5 valor en la ola 3 desde el que la sintesis de tres olas apoya",1.02492421886629,NA,NA,NA,NA
+"1","CC confirmar H1 y H2 en secuencia (%), igual a la sintesis",98.12,NA,NA,NA,NA
+"1","CC H2 pasa la prueba condicional (%), r = 0.1, igual a la sintesis",92.7618465068818,NA,NA,NA,NA
+"1","CC H2 pasa la prueba condicional (%), r = 0.3, igual a la sintesis",71.9443260884366,NA,NA,NA,NA
+"1","CC confirmar H1 y H2 en secuencia (%), dos tercios",76.9983333333333,NA,NA,NA,NA
+"1","CC H2 pasa la prueba condicional (%), r = 0.1, dos tercios",54.3073451817862,NA,NA,NA,NA
+"1","CC H2 pasa la prueba condicional (%), r = 0.3, dos tercios",22.0972493491675,NA,NA,NA,NA
+"2","CC confirmar H1 y H2 en secuencia (%), igual a la sintesis",94.0456666666667,NA,NA,NA,NA
+"2","CC H2 pasa la prueba condicional (%), r = 0.1, igual a la sintesis",82.4236931060585,NA,NA,NA,NA
+"2","CC H2 pasa la prueba condicional (%), r = 0.3, igual a la sintesis",52.1747707342246,NA,NA,NA,NA
+"2","CC confirmar H1 y H2 en secuencia (%), dos tercios",64.9196666666667,NA,NA,NA,NA
+"2","CC H2 pasa la prueba condicional (%), r = 0.1, dos tercios",40.4034120461011,NA,NA,NA,NA
+"2","CC H2 pasa la prueba condicional (%), r = 0.3, dos tercios",13.135441026203,NA,NA,NA,NA
+"1","IM confirmar H1 y H2 en secuencia (%), igual a la sintesis",98.5013333333333,NA,NA,NA,NA
+"1","IM H2 pasa la prueba condicional (%), r = 0.1, igual a la sintesis",93.58691256879,NA,NA,NA,NA
+"1","IM H2 pasa la prueba condicional (%), r = 0.3, igual a la sintesis",72.5535186511838,NA,NA,NA,NA
+"1","IM confirmar H1 y H2 en secuencia (%), dos tercios",78.8123333333333,NA,NA,NA,NA
+"1","IM H2 pasa la prueba condicional (%), r = 0.1, dos tercios",55.5803550146624,NA,NA,NA,NA
+"1","IM H2 pasa la prueba condicional (%), r = 0.3, dos tercios",21.731612099136,NA,NA,NA,NA
+"2","IM confirmar H1 y H2 en secuencia (%), igual a la sintesis",96.1643333333333,NA,NA,NA,NA
+"2","IM H2 pasa la prueba condicional (%), r = 0.1, igual a la sintesis",86.7278748465423,NA,NA,NA,NA
+"2","IM H2 pasa la prueba condicional (%), r = 0.3, igual a la sintesis",57.6125699820785,NA,NA,NA,NA
+"2","IM confirmar H1 y H2 en secuencia (%), dos tercios",70.066,NA,NA,NA,NA
+"2","IM H2 pasa la prueba condicional (%), r = 0.1, dos tercios",44.7791168538738,NA,NA,NA,NA
+"2","IM H2 pasa la prueba condicional (%), r = 0.3, dos tercios",14.6199945398255,NA,NA,NA,NA

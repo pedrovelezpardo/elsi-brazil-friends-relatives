@@ -1,0 +1,17 @@
+"decision","opcion","mediana_DE.1","pct_ic_sobre_cero.1","mediana_DE.2","pct_ic_sobre_cero.2"
+"contacto","c2",0,0,0.25,75
+"contacto","c3",0.093,50,0.35,100
+"contacto","c5",0.1,44,0.319,75
+"contacto","p2",0.029,3,0.173,69
+"contacto","p3",0.121,50,0.215,62
+"contacto","p5",0.172,50,0.358,84
+"ajuste","base",0.093,34,0.291,76
+"ajuste","base y salud",0.075,31,0.249,79
+"poblacion","con ambos vínculos",0.036,0,0.159,23
+"poblacion","sin dx de depresión",0.148,67,0.244,100
+"poblacion","sin limitación",0.061,0,0.3,88
+"poblacion","todas",0.13,65,0.316,100
+"desenlace","cesd8",0.081,31,0.265,78
+"desenlace","sint7",0.089,34,0.261,77
+"modelo","aditivo",0.075,32,0.265,79
+"modelo","cuatro grupos",0.107,33,0.264,76

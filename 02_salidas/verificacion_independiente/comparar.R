@@ -1,0 +1,26 @@
+# comparar.R: pone lado a lado las cifras del recálculo independiente (recalculo.csv) y las del código del proyecto.
+#   1. Con las mismas personas (casos completos), donde las dos versiones deben dar lo mismo.
+#   2. Con imputación múltiple, donde solo pueden diferir por el azar de la imputación.
+# El recálculo se hizo cuando el plan tenía cuatro hipótesis. La movilidad (su H4) es hoy una pregunta secundaria, y la comparación con los hijos
+# (su H3) se cambió por la versión de tres categorías que propuso el propio verificador (posterior.csv).
+# Uso: Rscript 02_salidas/verificacion_independiente/comparar.R
+here::i_am("02_salidas/verificacion_independiente/comparar.R"); source(here::here("01_scripts", "00_configuracion.R"))
+for (f in c("elsi.R", "analisis.R")) source(here::here("01_scripts", "funciones", f))
+V <- do.call(rbind, lapply(c("recalculo.csv", "posterior.csv"), function(a) read.csv(here::here("02_salidas", "verificacion_independiente", a)))); E <- read.csv(here::here("02_salidas", "tablas", "exploracion_olas_1_2.csv")); Y <- read.csv(here::here("02_salidas", "tablas", "sintesis_olas_1_2.csv"))
+XS <- paste("g + hijos_p +", BASE, SALUD); XF <- paste("g + hijos_p +", BASE, SALUD_FUN); XA <- paste("am_no + fa_no + hijos_p +", BASE, SALUD)
+una <- function(o) { d <- readRDS(here::here("02_salidas", "intermedios", sprintf("ola%d.rds", o))); C <- completos(d); p <- d$asistida %in% 0; K <- c(am_no = 1, fa_no = -1); A <- function(...) ajustar(..., nucleos = 1); W <- function(...) ajustar_dentro(..., nucleos = 1); pr <- A(C, "sint7", XS, p); mv <- A(C, "lim_mov", XF); v3 <- A(C, "sint7", paste("am_p + fa_p + hijos_p +", BASE, SALUD), p); T3 <- "CC tres categorias:"
+  f <- function(cantidad, aj, K) data.frame(ola = o, cantidad = cantidad, combinar(aj, K, "")[, c("est", "ee", "li", "ls", "n")])
+  rbind(f("CC H1", pr, k_h1(pf_de(pr))), f("CC H2", pr, k_h2), f("CC H4", mv, k_h1(pf_de(mv))), f("CC bA", pr, c(gsolo_ami = 1)), f("CC bF", pr, c(gsolo_par = 1)), f("CC bN", pr, c(gninguno = 1)), f("CC Hijos menos de una vez al mes", pr, c(hijos_pfuera_sin = 1)), f("CC Dos enfermedades frente a ninguna", pr, c(enf2 = 1)),
+    f(paste(T3, "tiene amigos y los ve menos"), v3, c(am_psin_contacto = 1)), f(paste(T3, "no tiene amigos"), v3, c(am_pno_tiene = 1)), f(paste(T3, "ve menos a familiares"), v3, c(fa_psin_contacto = 1)), f(paste(T3, "no tiene familiares fuera"), v3, c(fa_pno_tiene = 1)),
+    f(paste(T3, "H3 con la misma codificacion en ambos lados"), v3, c(am_psin_contacto = 1, hijos_pfuera_sin = -1)), f(paste(T3, "H2 entre quienes tienen el vinculo"), v3, c(am_psin_contacto = 1, fa_psin_contacto = -1)),
+    f("C1 sin dificultad funcional", A(C, "sint7", XF, p & d$lim %in% 0), k_h2), f("C2 sin diagnostico de depresion", A(C, "sint7", XS, p & d$dx_dep %in% 0), k_h2), f("C3 tienen amigos y familiares", A(C, "sint7", XS, p & d$tiene_ambos == 1), k_h2),
+    f("C4 mismo sector censal (solo donde la UPM es un sector)", W(C, "sint7", XS, "upm", p & d$sector %in% 1), k_h2), f("ALT C4 dentro de la UPM, todos los estratos", W(C, "sint7", XS, "upm", p), k_h2), f("C5 mismo hogar (modelo aditivo)", W(C, "sint7", XA, "hogar", p), K), f("ALT C5 mismo hogar (cuatro grupos)", W(C, "sint7", XS, "hogar", p), k_h2),
+    f("C6 fuerza de agarre, kg (todos con medida)", A(C, "agarre", XF), k_h2), f("ALT S1 sin salud, muestra propia", A(C, "sint7", paste("g + hijos_p +", BASE), p), k_h2), f("S2 modelo aditivo", A(C, "sint7", XA, p), K), f("S15 educacion de los padres", A(C, "sint7", paste(XS, "+ padres"), p), k_h2)) }
+M <- do.call(rbind, lapply(1:2, una)); M$ola <- as.character(M$ola); Z <- merge(M, V, by = c("ola", "cantidad"), all.x = TRUE, suffixes = c("", "_ind"))
+Z <- Z[order(Z$ola, Z$cantidad), c("ola", "cantidad", "est", "estimacion", "ee", "error_estandar", "n", "n_ind")]; Z$diferencia <- Z$est - Z$estimacion; write.csv(Z, here::here("02_salidas", "verificacion_independiente", "comparacion_casos_completos.csv"), row.names = FALSE)
+print(cbind(Z[1:2], round(Z[3:6], 4), Z[7:8], dif = signif(Z$diferencia, 2)), row.names = FALSE, right = FALSE)
+K4 <- list(H1 = c("Síntomas, modelo principal", "H1"), H2 = c("Síntomas, modelo principal", "H2"), H4 = c("Movilidad", "H1_mov"))   # nombre en el recálculo y en el proyecto
+cat("\nCon imputación múltiple (diferencia = proyecto menos independiente)\n"); I <- do.call(rbind, lapply(1:2, function(o) do.call(rbind, lapply(names(K4), function(h) { k <- K4[[h]]; a <- E[E$ola == o & E$analisis == k[1] & E$contraste == k[2], ]; b <- V[V$ola == as.character(o) & V$cantidad == paste("IM", h), ]; data.frame(ola = o, contraste = k[2], est = a$est, ind = b$estimacion, ee = a$ee, ee_ind = b$error_estandar, dif_en_ee = (a$est - b$estimacion) / a$ee) }))))
+print(cbind(I[1:2], round(I[3:7], 4)), row.names = FALSE)
+S <- do.call(rbind, lapply(names(K4), function(h) { k <- K4[[h]]; a <- Y[Y$analisis == k[1] & Y$contraste == k[2], ]; b <- V[V$ola == "1+2" & V$cantidad == paste0("IM ", h, " sintesis, correlacion 0.3"), ]; data.frame(contraste = k[2], est = a$est, ind = b$estimacion, li = a$li, li_ind = b$lim_inf, ls = a$ls, ls_ind = b$lim_sup) }))
+cat("\nSíntesis de las olas 1 y 2\n"); print(cbind(S[1], round(S[-1], 4)), row.names = FALSE)

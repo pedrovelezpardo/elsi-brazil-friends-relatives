@@ -1,0 +1,8 @@
+# 07_caida_hogar.R: cuánto cambia la diferencia entre amigos y familiares al comparar personas del mismo hogar, y si ese cambio supera el azar.
+here::i_am("01_scripts/07_caida_hogar.R"); source(here::here("01_scripts", "00_configuracion.R")); for (f in c("elsi.R", "analisis.R")) source(here("01_scripts", "funciones", f))
+RES <- here("02_salidas", "resultados.csv"); D <- lapply(1:2, function(o) readRDS(here("02_salidas", "intermedios", sprintf("ola%d.rds", o)))); K <- do.call(rbind, lapply(D, caida_hogar))
+# La estimación dentro del hogar tiene que coincidir con la de ajustar_dentro(), que es la que usa la comprobación C5
+for (o in 1:2) { a <- combinar(ajustar_dentro(completos(D[[o]]), "sint7", paste("am_no + fa_no + hijos_p +", BASE, SALUD), "hogar", D[[o]]$asistida == 0), c(am_no = 1, fa_no = -1), "H2"); k <- K[K$ola == o & K$contraste == "H2" & K$modelo == "dentro del hogar", ]; stopifnot(abs(a$est - k$est) < 1e-8, a$n == k$n); cat(sprintf("Ola %d: error por linealización %.3f y por bootstrap %.3f\n", o, a$ee, k$ee)) }
+S <- do.call(rbind, lapply(split(K, paste(K$modelo, K$contraste)), function(x) cbind(ola = "las dos", x[1, c("contraste", "modelo")], sintesis(x$est, x$ee)[c("est", "ee", "li", "ls")], n = sum(x$n), hogares = sum(x$hogares)))); K <- rbind(K, S[, names(K)]); rownames(K) <- NULL
+print(K, digits = 3, row.names = FALSE); write.csv(K, file.path(RUTAS$tablas, "caida_hogar_olas_1_2.csv"), row.names = FALSE)
+for (o in c("1", "2")) for (m in c("habitual", "dentro del hogar", "caída")) { x <- K[K$ola == o & K$contraste == "H2" & K$modelo == m, ]; resultado(sprintf("ola%s_hogar_%s_H2", o, sub(" .*", "", m)), x$est, RES, "síntomas", sprintf("%.3f [%.3f; %.3f]", x$est, x$li, x$ls)) }

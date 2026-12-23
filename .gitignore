@@ -1,0 +1,11 @@
+# Individual data and intermediate files with individual data never go to the repository
+*.dta
+*.zip
+*.rds
+*.RData
+02_salidas/intermedios/
+02_salidas/registro/
+03_manuscrito/
+.DS_Store
+__pycache__/
+.Rhistory

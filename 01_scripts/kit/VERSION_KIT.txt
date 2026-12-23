@@ -1,0 +1,10 @@
+Copia congelada del kit de investigación de Pedro Velez-Pardo.
+commit 8e0b013 del 19-12-2026
+Congelada el 23-12-2026
+
+Archivos:
+analisis/kit_analisis.R
+figuras/figuras_kit.R
+figuras/estilo_kit.py
+plantillas/word/referencia_kit.docx
+analisis/contratos.R

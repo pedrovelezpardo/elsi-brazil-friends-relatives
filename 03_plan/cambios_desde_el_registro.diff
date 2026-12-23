@@ -1,0 +1,5 @@
+--- registered/01_scripts/funciones/elsi.R
++++ closed/01_scripts/funciones/elsi.R
+@@ -21 +21 @@
+-  hogar = c("idhousehold", "idhousehold2", "idhousehold3"), n_hogar = c("nresidents", "ar6", "nresidents3"), house_income_pc = c("house_income_pc", "house_income_pc3"),
++  hogar = c("idhousehold", "idhousehold2", "idhousehold3", "iddom3"), n_hogar = c("nresidents", "ar6", "nresidents3"), house_income_pc = c("house_income_pc", "house_income_pc3", "rendadompc"),

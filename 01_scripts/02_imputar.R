@@ -1,0 +1,3 @@
+# 02_imputar.R: 20 imputaciones por ola. Tarda entre cuatro y cinco minutos con cuatro núcleos (238 y 289 s medidos el 23-12-2026).
+here::i_am("01_scripts/02_imputar.R"); source(here::here("01_scripts", "00_configuracion.R")); for (f in c("elsi.R", "analisis.R")) source(here("01_scripts", "funciones", f))
+for (o in 1:2) { t0 <- Sys.time(); d <- readRDS(here("02_salidas", "intermedios", sprintf("ola%d.rds", o))); imp <- imputar(d, m = 20); saveRDS(imp, here("02_salidas", "intermedios", sprintf("imp%d.rds", o))); cat(sprintf("Ola %d: %d imputaciones en %.0f s\n", o, length(imp), as.numeric(difftime(Sys.time(), t0, units = "secs")))) }

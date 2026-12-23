@@ -1,0 +1,5 @@
+Registration: https://osf.io/fsm5v
+DOI: https://doi.org/10.17605/OSF.IO/FSM5V
+Received by OSF: 2026-12-23T20:05:03Z
+Title: In-person contact with friends and relatives and depressive symptoms among older adults in ELSI-Brazil. Preregistered test in wave 3 (2023-24)
+License: CC BY 4.0

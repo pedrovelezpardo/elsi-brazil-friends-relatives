@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below, together with ELSI-Brazil."
+type: software
+title: "In-person contact with friends and relatives and depressive symptoms in ELSI-Brazil: Analysis code"
+version: 1.0.0
+date-released: 2026-12-23
+repository-code: "https://github.com/pedrovelezpardo/elsi-brazil-friends-relatives"
+license: MIT
+authors:
+  - family-names: Velez-Pardo
+    given-names: Pedro
+    orcid: "https://orcid.org/0009-0006-3850-0440"
+    affiliation: "Universidad CES, Medellín, Colombia"
+  - family-names: Parra-Dunoyer
+    given-names: Daniela
+    orcid: "https://orcid.org/0009-0006-1005-7408"
+    affiliation: "Universidad CES, Medellín, Colombia"
+references:
+  - type: generic
+    title: "Preregistration on the Open Science Framework"
+    authors:
+      - family-names: Velez-Pardo
+        given-names: Pedro
+      - family-names: Parra-Dunoyer
+        given-names: Daniela
+    doi: 10.17605/OSF.IO/FSM5V
+    year: 2026
